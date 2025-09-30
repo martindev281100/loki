@@ -13,6 +13,8 @@ Entries should include a reference to the pull request that introduced the chang
 
 ## Unreleased
 
+## 6.42.0
+
 ## 6.41.1
 
 - [CHANGE] Changed version of Grafana Loki to 3.5.5.
